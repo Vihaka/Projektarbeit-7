@@ -1,0 +1,188 @@
+{
+  "A1": [
+    {
+      "id": "a1_first_steps",
+      "name": "First Steps",
+      "description": "First correct answer in A1",
+      "condition": "first_correct"
+    },
+    {
+      "id": "a1_streak_starter",
+      "name": "Streak Starter",
+      "description": "3 correct answers in a row",
+      "condition": "streak_3"
+    },
+    {
+      "id": "a1_streak_master",
+      "name": "Streak Master",
+      "description": "10 correct answers in a row",
+      "condition": "streak_10"
+    },
+    {
+      "id": "a1_grammar_guard",
+      "name": "Grammar Guard",
+      "description": "10 correct grammar tasks in A1",
+      "condition": "grammar_10"
+    },
+    {
+      "id": "a1_reading_ranger",
+      "name": "Reading Ranger",
+      "description": "10 correct reading tasks in A1",
+      "condition": "reading_10"
+    },
+    {
+      "id": "a1_vocab_collector",
+      "name": "Vocab Collector",
+      "description": "10 correct vocab tasks in A1",
+      "condition": "vocab_10"
+    },
+    {
+      "id": "a1_comeback_kid",
+      "name": "Comeback Kid",
+      "description": "Correct answer after a wrong one",
+      "condition": "comeback"
+    },
+    {
+      "id": "a1_perfectionist",
+      "name": "Perfectionist",
+      "description": "5 correct answers without a mistake",
+      "condition": "streak_5"
+    },
+    {
+      "id": "a1_point_hunter",
+      "name": "Point Hunter",
+      "description": "Earn 50 points in A1",
+      "condition": "points_50"
+    },
+    {
+      "id": "a1_level_conqueror",
+      "name": "Level Conqueror",
+      "description": "Complete level A1",
+      "condition": "level_complete"
+    }
+  ],
+  "A2": [
+    {
+      "id": "a2_second_steps",
+      "name": "Second Steps",
+      "description": "First correct answer in A2",
+      "condition": "first_correct"
+    },
+    {
+      "id": "a2_streak_builder",
+      "name": "Streak Builder",
+      "description": "3 correct answers in a row",
+      "condition": "streak_3"
+    },
+    {
+      "id": "a2_streak_champion",
+      "name": "Streak Champion",
+      "description": "10 correct answers in a row",
+      "condition": "streak_10"
+    },
+    {
+      "id": "a2_grammar_knight",
+      "name": "Grammar Knight",
+      "description": "10 correct grammar tasks in A2",
+      "condition": "grammar_10"
+    },
+    {
+      "id": "a2_reading_explorer",
+      "name": "Reading Explorer",
+      "description": "10 correct reading tasks in A2",
+      "condition": "reading_10"
+    },
+    {
+      "id": "a2_vocab_crafter",
+      "name": "Vocab Crafter",
+      "description": "10 correct vocab tasks in A2",
+      "condition": "vocab_10"
+    },
+    {
+      "id": "a2_resilient_learner",
+      "name": "Resilient Learner",
+      "description": "Correct answer after a wrong one",
+      "condition": "comeback"
+    },
+    {
+      "id": "a2_precision_expert",
+      "name": "Precision Expert",
+      "description": "5 correct answers without a mistake",
+      "condition": "streak_5"
+    },
+    {
+      "id": "a2_point_grinder",
+      "name": "Point Grinder",
+      "description": "Earn 50 points in A2",
+      "condition": "points_50"
+    },
+    {
+      "id": "a2_level_ascender",
+      "name": "Level Ascender",
+      "description": "Complete level A2",
+      "condition": "level_complete"
+    }
+  ],
+  "B1": [
+    {
+      "id": "b1_third_steps",
+      "name": "Third Steps",
+      "description": "First correct answer in B1",
+      "condition": "first_correct"
+    },
+    {
+      "id": "b1_streak_dominator",
+      "name": "Streak Dominator",
+      "description": "3 correct answers in a row",
+      "condition": "streak_3"
+    },
+    {
+      "id": "b1_streak_legend",
+      "name": "Streak Legend",
+      "description": "10 correct answers in a row",
+      "condition": "streak_10"
+    },
+    {
+      "id": "b1_grammar_mastermind",
+      "name": "Grammar Mastermind",
+      "description": "10 correct grammar tasks in B1",
+      "condition": "grammar_10"
+    },
+    {
+      "id": "b1_reading_strategist",
+      "name": "Reading Strategist",
+      "description": "10 correct reading tasks in B1",
+      "condition": "reading_10"
+    },
+    {
+      "id": "b1_vocab_architect",
+      "name": "Vocab Architect",
+      "description": "10 correct vocab tasks in B1",
+      "condition": "vocab_10"
+    },
+    {
+      "id": "b1_unbreakable_mind",
+      "name": "Unbreakable Mind",
+      "description": "Correct answer after a wrong one",
+      "condition": "comeback"
+    },
+    {
+      "id": "b1_flawless_thinker",
+      "name": "Flawless Thinker",
+      "description": "5 correct answers without a mistake",
+      "condition": "streak_5"
+    },
+    {
+      "id": "b1_point_dominator",
+      "name": "Point Dominator",
+      "description": "Earn 50 points in B1",
+      "condition": "points_50"
+    },
+    {
+      "id": "b1_level_victor",
+      "name": "Level Victor",
+      "description": "Complete level B1",
+      "condition": "level_complete"
+    }
+  ]
+}

@@ -1,25 +1,27 @@
-# Python Müll
+# Python Müll ignorieren
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Virtuelle Umgebung (NIEMALS hochladen)
-venv/
+# Virtuelle Umgebungen ignorieren (WICHTIG!)
 .venv/
+venv/
+ENV/
 env/
 
-# Große Dateien (Modelle)
+# Große Model-Dateien ignorieren (WICHTIG!)
 *.gguf
 *.bin
 *.pth
+*.pt
 lora_out/
 merged_model/
 
-# Build Ordner
+# Build-Ordner ignorieren (die Anwendungen)
 build/
 dist/
 *.spec
 
-# VS Code Settings
-.vscode/
+# System-Dateien
 .DS_Store
+.vscode/
